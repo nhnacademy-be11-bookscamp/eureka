@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: eureka-test
+
+  cloud:
+    config:
+      enabled: false
+      import-check:
+        enabled: false
